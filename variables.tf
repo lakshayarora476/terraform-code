@@ -1,7 +1,7 @@
 variable "rg_name" {
   type        = string
   description = "Resource group name"
-  default     = "lakshay-rg"
+  default     = "neptune-rg"
 }
 
 variable "environment" {
@@ -44,4 +44,33 @@ variable "nsg_name" {
   type        = string
   description = "nsg name"
   default     = "lakshay-nsg"
+}
+
+variable "policy_name" {
+  type    = string
+  default = "lakshay-policy"
+
+}
+
+variable "policy_type" {
+  type    = string
+  default = "Custom"
+
+}
+
+variable "policy_displayName" {
+  type    = string
+  default = "Secure transfer to storage account"
+
+}
+
+variable "policy_mode" {
+  type    = string
+  default = "Indexed"
+
+}
+
+variable "kv-name" {
+  type    = string
+  default = "neptune-kv46783"
 }
